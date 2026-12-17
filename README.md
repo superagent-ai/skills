@@ -7,19 +7,19 @@ Each skill ships in the open [Agent Skills](https://agentskills.io/) format and 
 ## Skills
 
 <details>
-<summary><b>superagent</b>: configure MCP, context hooks, and signed webhooks safely</summary>
+<summary><b>superagent</b>: set up and operate Superagent end to end</summary>
 
-Use it when you want to connect Cursor, Claude Code, Codex CLI, or another MCP client to Superagent, enforce Context Guardrails through coding-agent hooks, set up signed webhook notifications, troubleshoot the connection, inspect findings and reports, scan context, check Contributor Trust, or manage Runtime Guardrails.
+Use it to set up Superagent from your coding agent in three steps: connect sources (GitHub, Bitbucket, Vercel, Cloudflare, container registries), protect what matters (PR scanning and Red Teaming on repositories, Site Guard decoys and Script Guard on websites, images, applications, agents, and logs), and connect your software factory through signed webhooks, fixing agents (Cursor, Claude Code, Codex, Devin), or Slack. It connects the agent to the Superagent MCP server with OAuth sign-in, or an API key for unattended automations, adds Site Guard to a Next.js `proxy.ts`, enforces Context Guardrails through coding-agent hooks, and triages findings.
 
-This is an explicit, opt-in remote integration. It never connects, sends data, changes MCP or hook configuration or organization webhooks, spends organization credits, deletes findings, or changes endpoint policy without the user's request and the required confirmation. API keys and webhook signing secrets stay out of tracked configuration.
+This is an explicit, opt-in remote integration. It never connects, sends data, changes configuration, edits your code, spends organization credits, switches Site Guard to Block, deletes data, or changes endpoint policy without your request and the required confirmation. API keys, site keys, scanner headers, and webhook signing secrets never pass through chat or tracked files.
 
 ```
-Connect Cursor to the Superagent MCP server
-Add Context Guardrails to my coding agent's hooks
-Set up a signed webhook for completed finding triage
-List my unresolved high-risk Superagent findings
-Scan this skill with Superagent Context Guardrails
-Troubleshoot a 401 from the Superagent MCP server
+Set up Superagent for this repository
+Add Site Guard to this Next.js app
+Turn on Script Guard for shop.example.com
+Send new critical findings to a Cursor Automation that opens fix PRs
+Post Site Guard alerts to #security in Slack
+What should I fix first?
 ```
 
 </details>
@@ -312,7 +312,7 @@ Once installed, skills load on their own when a task matches — nothing to reme
 
 ```
 skills/
-  superagent/             SKILL.md (opt-in Superagent MCP integration)
+  superagent/             SKILL.md + references/ (opt-in Superagent setup and operations)
   hacker/                 SKILL.md + references/ (instruction-only engagement framework)
   redteam-autoresearch/   SKILL.md + references/ + scripts/ (red-team autoresearch harness)
   ci-cd-security/         SKILL.md + references/
